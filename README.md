@@ -57,9 +57,12 @@ I'm a **22-year-old** student at **1337 Khouribga**, pursuing a degree in **Comp
 
 Here are some of my favorite projects:
 
+- **[Portfolio](https://my-portfolio-oussama05farah-5777.vercel.app/)**: My portfolio.
 - **[ft_transcendence](https://github.com/oussama-fa/ft_transcendence_42)**: Full Stack Application using `nextJs`, `NestJS`, `Postgres`.
 - **[Tic-Tac-Toe](https://github.com/oussama-fa/Tic-Tac-Toe)**: learning `react`, `tailwind css` and `dark/light mode`.
 - **[TODO-list](https://github.com/oussama-fa/TODO-list)**: learning `html`, `css` and `js`.
+- **[inception](https://github.com/oussama-fa/inception_42/)**: DevOps.
+- **[ft_Irc](https://github.com/oussama-fa/ft_Irc_42)**: following RFC building IRC server.
 - **[Cpp09](https://github.com/oussama-fa/Cpp09_42)**: Algorithm.
 - **[Cpp08](https://github.com/oussama-fa/Cpp08_42)**: Containers `STL`.
 - **[Cpp07](https://github.com/oussama-fa/Cpp07_42)**: templates.
