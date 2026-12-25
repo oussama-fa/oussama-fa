@@ -17,7 +17,7 @@
 
 ### About Me
 
-I'm a **21-year-old** student at **1337 Khouribga**, pursuing a degree in **Computer Science**. Originally from **Fez**, Morocco, I’m passionate about learning and growing in the tech world.
+I'm a **22-year-old** student at **1337 Khouribga**, pursuing a degree in **Computer Science**. Originally from **Fez**, Morocco, I’m passionate about learning and growing in the tech world.
 
 ---
 <div align="center">
@@ -57,6 +57,7 @@ I'm a **21-year-old** student at **1337 Khouribga**, pursuing a degree in **Comp
 
 Here are some of my favorite projects:
 
+- **[ft_transcendence](https://github.com/oussama-fa/ft_transcendence_42)**: Full Stack Application using `nextJs`, `NestJS`, `Postgres`.
 - **[Tic-Tac-Toe](https://github.com/oussama-fa/Tic-Tac-Toe)**: learning `react`, `tailwind css` and `dark/light mode`.
 - **[TODO-list](https://github.com/oussama-fa/TODO-list)**: learning `html`, `css` and `js`.
 - **[Cpp09](https://github.com/oussama-fa/Cpp09_42)**: Algorithm.
